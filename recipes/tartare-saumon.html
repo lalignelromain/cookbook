@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tartare de Saumon | Recettes de Prestige</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/recipe.css">
+</head>
+<body>
+    <!-- Barre latérale -->
+    <nav class="side-nav">
+        <div class="side-nav-header">
+            <span class="nav-logo" role="img" aria-label="Toque de cuisine">🧑‍🍳</span>
+        </div>
+        <ul class="side-nav-links">
+            <li>
+                <a href="../index.html" class="side-nav-link">
+                    <span class="link-icon">🏠</span>
+                    <span class="link-label">Accueil</span>
+                </a>
+            </li>
+            <li>
+                <a href="../pages/entrees.html" class="side-nav-link active">
+                    <span class="link-icon">🍽️</span>
+                    <span class="link-label">Entrées</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+    <main>
+        <div class="recipe-card">
+            <div class="recipe-header">
+                <h1 class="recipe-title">Tartare de Saumon</h1>
+                <div class="recipe-meta">
+                    <div class="meta-item">⏱ 15 min</div>
+                    <div class="meta-item">🍽️ 4 personnes</div>
+                    <div class="meta-item">🌟 Facile</div>
+                </div>
+            </div>
+            <div class="recipe-section">
+                <h2 class="section-title">Ingrédients</h2>
+                <ul class="ingredients-list">
+                    <li class="ingredient-item">
+                        <span>Saumon frais</span>
+                        <span class="ingredient-quantity">400 g</span>
+                    </li>
+                    <li class="ingredient-item">
+                        <span>Ciboulette</span>
+                        <span class="ingredient-quantity">1 bouquet</span>
+                    </li>
+                    <li class="ingredient-item">
+                        <span>Citron</span>
+                        <span class="ingredient-quantity">1</span>
+                    </li>
+                    <li class="ingredient-item">
+                        <span>Sauce soja</span>
+                        <span class="ingredient-quantity">1 cuillère à soupe</span>
+                    </li>
+                    <li class="ingredient-item">
+                        <span>Huile d'olive</span>
+                        <span class="ingredient-quantity">2 cuillères à soupe</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="recipe-section">
+                <h2 class="section-title">Étapes</h2>
+                <ol class="steps-list">
+                    <li class="step-item">
+                        <strong>Préparation :</strong><br>
+                        Couper le saumon en petits dés. Ajouter la ciboulette ciselée, le jus de citron, la sauce soja et l'huile d'olive.
+                    </li>
+                    <li class="step-item">
+                        <strong>Repos :</strong><br>
+                        Laisser mariner 10 min au frigo avant de servir.
+                    </li>
+                </ol>
+            </div>
+            <div class="recipe-section">
+                <h2 class="section-title">Astuces</h2>
+                <div class="tips-box">
+                    <p>Accompagnez de toasts ou de blinis.</p>
+                </div>
+            </div>
+            <div class="recipe-buttons">
+                <button onclick="window.print()" class="recipe-btn">Imprimer</button>
+            </div>
+        </div>
+    </main>
+    <button class="scroll-top-btn" id="scrollTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</button>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salade César | Recettes de Prestige</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/recipe.css">
+</head>
+<body>
+    <!-- Barre latérale -->
+    <nav class="side-nav">
+        <div class="side-nav-header">
+            <span class="nav-logo" role="img" aria-label="Toque de cuisine">🧑‍🍳</span>
+        </div>
+        <ul class="side-nav-links">
+            <li>
+                <a href="../index.html" class="side-nav-link">
+                    <span class="link-icon">🏠</span>
+                    <span class="link-label">Accueil</span>
+                </a>
+            </li>
+            <li>
+                <a href="../pages/entrees.html" class="side-nav-link active">
+                    <span class="link-icon">🍽️</span>
+                    <span class="link-label">Entrées</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+    <main>
+        <div class="recipe-card">
+            <div class="recipe-header">
+                <h1 class="recipe-title">Salade César</h1>
+                <div class="recipe-meta">
+                    <div class="meta-item">⏱ 20 min</div>
+                    <div class="meta-item">🍽️ 4 personnes</div>
+                    <div class="meta-item">🌟 Facile</div>
+                </div>
+            </div>
+            <div class="recipe-section">
+                <h2 class="section-title">Ingrédients</h2>
+                <ul class="ingredients-list">
+                    <li class="ingredient-item">
+                        <span>Poulet grillé</span>
+                        <span class="ingredient-quantity">2 blancs</span>
+                    </li>
+                    <li class="ingredient-item">
+                        <span>Laitue romaine</span>
+                        <span class="ingredient-quantity">1</span>
+                    </li>
+                    <li class="ingredient-item">
+                        <span>Croûtons</span>
+                        <span class="ingredient-quantity">100 g</span>
+                    </li>
+                    <li class="ingredient-item">
+                        <span>Parmesan</span>
+                        <span class="ingredient-quantity">50 g</span>
+                    </li>
+                    <li class="ingredient-item">
+                        <span>Sauce César</span>
+                        <span class="ingredient-quantity">10 cl</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="recipe-section">
+                <h2 class="section-title">Étapes</h2>
+                <ol class="steps-list">
+                    <li class="step-item">
+                        <strong>Préparation :</strong><br>
+                        Laver et sécher la laitue, couper le poulet en dés.
+                    </li>
+                    <li class="step-item">
+                        <strong>Montage :</strong><br>
+                        Mélanger la laitue, le poulet, les croûtons et le parmesan râpé. Arroser de sauce César.
+                    </li>
+                </ol>
+            </div>
+            <div class="recipe-section">
+                <h2 class="section-title">Astuces</h2>
+                <div class="tips-box">
+                    <p>Pour une version plus légère, utilisez une sauce yaourt.</p>
+                </div>
+            </div>
+            <div class="recipe-buttons">
+                <button onclick="window.print()" class="recipe-btn">Imprimer</button>
+            </div>
+        </div>
+    </main>
+    <button class="scroll-top-btn" id="scrollTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</button>
+</body>
+</html>

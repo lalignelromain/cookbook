@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiramisu | Recettes de Prestige</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/recipe.css">
+</head>
+<body>
+    <!-- Barre latérale -->
+    <nav class="side-nav">
+        <div class="side-nav-header">
+            <span class="nav-logo" role="img" aria-label="Toque de cuisine">🧑‍🍳</span>
+        </div>
+        <ul class="side-nav-links">
+            <li>
+                <a href="../index.html" class="side-nav-link">
+                    <span class="link-icon">🏠</span>
+                    <span class="link-label">Accueil</span>
+                </a>
+            </li>
+            <li>
+                <a href="../pages/desserts.html" class="side-nav-link active">
+                    <span class="link-icon">🍰</span>
+                    <span class="link-label">Desserts</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+    <main>
+        <div class="recipe-card">
+            <div class="recipe-header">
+                <h1 class="recipe-title">Tiramisu</h1>
+                <div class="recipe-meta">
+                    <div class="meta-item">⏱ 30 min (+ 4h de repos)</div>
+                    <div class="meta-item">🍽️ 6 personnes</div>
+                    <div class="meta-item">🌟 Facile</div>
+                </div>
+            </div>
+            <div class="recipe-section">
+                <h2 class="section-title">Ingrédients</h2>
+                <ul class="ingredients-list">
+                    <li class="ingredient-item">
+                        <span>Biscuits cuillère</span>
+                        <span class="ingredient-quantity">24</span>
+                    </li>
+                    <li class="ingredient-item">
+                        <span>Mascarpone</span>
+                        <span class="ingredient-quantity">250 g</span>
+                    </li>
+                    <li class="ingredient-item">
+                        <span>Œufs</span>
+                        <span class="ingredient-quantity">3</span>
+                    </li>
+                    <li class="ingredient-item">
+                        <span>Sucre</span>
+                        <span class="ingredient-quantity">100 g</span>
+                    </li>
+                    <li class="ingredient-item">
+                        <span>Café fort</span>
+                        <span class="ingredient-quantity">20 cl</span>
+                    </li>
+                    <li class="ingredient-item">
+                        <span>Cacao en poudre</span>
+                        <span class="ingredient-quantity">2 cuillères à soupe</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="recipe-section">
+                <h2 class="section-title">Étapes</h2>
+                <ol class="steps-list">
+                    <li class="step-item">
+                        <strong>Crème :</strong><br>
+                        Monter les jaunes d'œufs avec le sucre, ajouter le mascarpone.
+                    </li>
+                    <li class="step-item">
+                        <strong>Montage :</strong><br>
+                        Tremper les biscuits dans le café et les disposer en couche. Alterner avec la crème.
+                    </li>
+                    <li class="step-item">
+                        <strong>Repos :</strong><br>
+                        Saupoudrer de cacao et réfrigérer 4h minimum.
+                    </li>
+                </ol>
+            </div>
+            <div class="recipe-section">
+                <h2 class="section-title">Astuces</h2>
+                <div class="tips-box">
+                    <p>Pour une version sans café, utilisez un sirop de fruits rouges.</p>
+                </div>
+            </div>
+            <div class="recipe-buttons">
+                <button onclick="window.print()" class="recipe-btn">Imprimer</button>
+            </div>
+        </div>
+    </main>
+    <button class="scroll-top-btn" id="scrollTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</button>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paris-Brest | Recettes de Prestige</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/recipe.css">
+</head>
+<body>
+    <!-- Barre latérale -->
+    <nav class="side-nav">
+        <div class="side-nav-header">
+            <span class="nav-logo" role="img" aria-label="Toque de cuisine">🧑‍🍳</span>
+        </div>
+        <ul class="side-nav-links">
+            <li>
+                <a href="../index.html" class="side-nav-link">
+                    <span class="link-icon">🏠</span>
+                    <span class="link-label">Accueil</span>
+                </a>
+            </li>
+            <li>
+                <a href="../pages/desserts.html" class="side-nav-link active">
+                    <span class="link-icon">🍰</span>
+                    <span class="link-label">Desserts</span>
+                </a>
+            </li>
+        </ul>
+    </nav>
+    <main>
+        <div class="recipe-card">
+            <div class="recipe-header">
+                <h1 class="recipe-title">Paris-Brest</h1>
+                <div class="recipe-meta">
+                    <div class="meta-item">⏱ 1h30</div>
+                    <div class="meta-item">🍽️ 6 personnes</div>
+                    <div class="meta-item">🌟 Difficile</div>
+                </div>
+            </div>
+            <div class="recipe-section">
+                <h2 class="section-title">Ingrédients</h2>
+                <ul class="ingredients-list">
+                    <li class="ingredient-item">
+                        <span>Pâte à choux</span>
+                        <span class="ingredient-quantity">250 g</span>
+                    </li>
+                    <li class="ingredient-item">
+                        <span>Beurre</span>
+                        <span class="ingredient-quantity">150 g</span>
+                    </li>
+                    <li class="ingredient-item">
+                        <span>Sucre</span>
+                        <span class="ingredient-quantity">100 g</span>
+                    </li>
+                    <li class="ingredient-item">
+                        <span>Œufs</span>
+                        <span class="ingredient-quantity">4</span>
+                    </li>
+                    <li class="ingredient-item">
+                        <span>Praliné</span>
+                        <span class="ingredient-quantity">150 g</span>
+                    </li>
+                    <li class="ingredient-item">
+                        <span>Crème pâtissière</span>
+                        <span class="ingredient-quantity">250 g</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="recipe-section">
+                <h2 class="section-title">Étapes</h2>
+                <ol class="steps-list">
+                    <li class="step-item">
+                        <strong>Couronne :</strong><br>
+                        Former une couronne avec la pâte à choux et cuire à 180°C pendant 30 min.
+                    </li>
+                    <li class="step-item">
+                        <strong>Crème mousseline :</strong><br>
+                        Mélanger la crème pâtissière avec le praliné et le beurre mou.
+                    </li>
+                    <li class="step-item">
+                        <strong>Montage :</strong><br>
+                        Garnir la couronne refroidie avec la crème mousseline et saupoudrer d'amandes effilées.
+                    </li>
+                </ol>
+            </div>
+            <div class="recipe-section">
+                <h2 class="section-title">Astuces</h2>
+                <div class="tips-box">
+                    <p>Pour une texture parfaite, laissez reposer la pâte à choux 1h avant cuisson.</p>
+                </div>
+            </div>
+            <div class="recipe-buttons">
+                <button onclick="window.print()" class="recipe-btn">Imprimer</button>
+            </div>
+        </div>
+    </main>
+    <button class="scroll-top-btn" id="scrollTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</button>
+</body>
+</html>
