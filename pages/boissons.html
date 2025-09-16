@@ -6,72 +6,47 @@
     <title>Boissons | Recettes de Prestige</title>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/recipe.css">
 </head>
 <body>
-    <!-- Barre latérale -->
-    <nav class="side-nav">
-        <div class="side-nav-header">
-            <svg class="nav-logo" viewBox="0 0 50 50">
-                <path d="M25 0 L50 12.5 L50 37.5 L25 50 L0 37.5 L0 12.5 Z" fill="none" stroke="currentColor" stroke-width="1.5"></svg>
-            </div>
-        <ul class="side-nav-links">
-            <li>
-                <a href="../index.html" class="side-nav-link">
-                    <span class="link-icon">🏠</span>
-                    <span class="link-label">Accueil</span>
-                </a>
-            </li>
-            <li>
-                <a href="entrees.html" class="side-nav-link">
-                    <span class="link-icon">🍽️</span>
-                    <span class="link-label">Entrées</span>
-                </a>
-            </li>
-            <li>
-                <a href="plats.html" class="side-nav-link">
-                    <span class="link-icon">🍲</span>
-                    <span class="link-label">Plats</span>
-                </a>
-            </li>
-            <li>
-                <a href="desserts.html" class="side-nav-link">
-                    <span class="link-icon">🍰</span>
-                    <span class="link-label">Desserts</span>
-                </a>
-            </li>
-            <li>
-                <a href="#" class="side-nav-link active">
-                    <span class="link-icon">🍷</span>
-                    <span class="link-label">Boissons</span>
-                </a>
-            </li>
-            <li>
-                <a href="sauces-epices.html" class="side-nav-link">
-                    <span class="link-icon">🧂</span>
-                    <span class="link-label">Sauces & Épices</span>
-                </a>
-            </li>
-            <li>
-                <a href="apero-dinatoire.html" class="side-nav-link">
-                    <span class="link-icon">🥪</span>
-                    <span class="link-label">Apéro Dinatoire</span>
-                </a>
-            </li>
+    
+    <nav class="mobile-nav">
+        <div class="mobile-nav-header">
+            <span class="nav-logo" role="img" aria-label="Toque de cuisine">🧑‍🍳</span>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Menu principal">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+        <ul class="nav-links" id="main-menu">
+            <li><a href="../index.html" class="nav-link">🏠 Accueil</a></li>
+            <li><a href="entrees.html" class="nav-link">🍽️ Entrées</a></li>
+            <li><a href="plats.html" class="nav-link">🍲 Plats</a></li>
+            <li><a href="desserts.html" class="nav-link">🍰 Desserts</a></li>
+            <li><a href="boissons.html" class="nav-link active" aria-current="page">🍷 Boissons</a></li>
+            <li><a href="sauces-epices.html" class="nav-link">🧂 Sauces & Épices</a></li>
+            <li><a href="apero-dinatoire.html" class="nav-link">🥪 Apéro Dinatoire</a></li>
         </ul>
     </nav>
-    <!-- Contenu principal -->
-    <main>
-        <section class="hero-section fade-in">
-                        <h1 class="hero-title">Boissons</h1>
+
+    <main class="main-content">
+        <header class="hero-section fade-in">
+            <h1 class="hero-title">Boissons</h1>
             <p class="hero-subtitle">Cocktails et boissons pour accompagner vos plats.</p>
-        </section>
-        <!-- Grille des recettes -->
+        </header>
+
         <section class="recipes-grid" id="recipes">
-            
         </section>
     </main>
-    <!-- Bouton de retour en haut -->
-    <button class="scroll-top-btn" id="scrollTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</button>
-    <script src="../assets/js/main.js"></script>
+    
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Retour en haut de page">↑</button>
+
+    <footer>
+        <p>© 2025 Recettes</p>
+    </footer>
+
+    <script src="../assets/js/recipe.js" defer></script>
+    <script src="../assets/js/main.js" defer></script>
 </body>
 </html>

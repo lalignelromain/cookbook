@@ -9,39 +9,39 @@
     <link rel="stylesheet" href="../assets/css/recipe.css">
 </head>
 <body>
-    <!-- Barre latérale simplifiée -->
-    <nav class="side-nav">
-        <div class="side-nav-header">
+    
+    <nav class="mobile-nav">
+        <div class="mobile-nav-header">
             <span class="nav-logo" role="img" aria-label="Toque de cuisine">🧑‍🍳</span>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Menu principal">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
         </div>
-        <ul class="side-nav-links">
-            <li>
-                <a href="../index.html" class="side-nav-link">
-                    <span class="link-icon">🏠</span>
-                    <span class="link-label">Accueil</span>
-                </a>
-            </li>
-            <li>
-                <a href="../pages/plats.html" class="side-nav-link active">
-                    <span class="link-icon">🍲</span>
-                    <span class="link-label">Plats</span>
-                </a>
-            </li>
+        <ul class="nav-links" id="main-menu">
+            <li><a href="../index.html" class="nav-link">🏠 Accueil</a></li>
+            <li><a href="../pages/entrees.html" class="nav-link">🍽️ Entrées</a></li>
+            <li><a href="../pages/plats.html" class="nav-link active" aria-current="page">🍲 Plats</a></li>
+            <li><a href="../pages/desserts.html" class="nav-link">🍰 Desserts</a></li>
+            <li><a href="../pages/boissons.html" class="nav-link">🍷 Boissons</a></li>
+            <li><a href="../pages/sauces-epices.html" class="nav-link">🧂 Sauces & Épices</a></li>
+            <li><a href="../pages/apero-dinatoire.html" class="nav-link">🥪 Apéro Dinatoire</a></li>
         </ul>
     </nav>
-
-    <main>
-        <div class="recipe-card">
-            <div class="recipe-header">
+    
+    <main class="main-content">
+        <article class="recipe-content">
+            <header class="recipe-header">
                 <h1 class="recipe-title">Lasagnes aux légumes du soleil</h1>
                 <div class="recipe-meta">
                     <div class="meta-item">⏱ 1h35</div>
                     <div class="meta-item">🍽️ 8 personnes</div>
                     <div class="meta-item">🌟 Facile</div>
                 </div>
-            </div>
+            </header>
 
-            <div class="recipe-section">
+            <section class="recipe-section">
                 <h2 class="section-title">Ingrédients</h2>
                 <ul class="ingredients-list">
                     <li class="ingredient-item">
@@ -109,9 +109,9 @@
                         <span class="ingredient-quantity">-</span>
                     </li>
                 </ul>
-            </div>
+            </section>
 
-            <div class="recipe-section">
+            <section class="recipe-section">
                 <h2 class="section-title">Étapes</h2>
                 <ol class="steps-list">
                     <li class="step-item">
@@ -131,21 +131,27 @@
                         Filmer et réfrigérer 2h (idéalement une nuit). Enfourner à 180°C pendant 35 min après avoir ajouté des noisettes de beurre sur le dessus.
                     </li>
                 </ol>
-            </div>
+            </section>
 
-            <div class="recipe-section">
+            <section class="recipe-section">
                 <h2 class="section-title">Astuces</h2>
                 <div class="tips-box">
                     <p>Parfait tiède ou froid. Pour 8 personnes, utilisez un plat de 24x30 cm. Variante végétarienne : omettez la viande et ajoutez des champignons ou des épinards.</p>
                 </div>
-            </div>
+            </section>
 
-            <div class="recipe-buttons">
+            <footer class="recipe-footer">
                 <button onclick="window.print()" class="recipe-btn">Imprimer</button>
-            </div>
-        </div>
+            </footer>
+        </article>
     </main>
 
-    <button class="scroll-top-btn" id="scrollTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</button>
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Retour en haut de page">↑</button>
+
+    <footer>
+        <p>© 2025 Recettes</p>
+    </footer>
+
+    <script src="../assets/js/main.js" defer></script>
 </body>
 </html>

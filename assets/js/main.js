@@ -1,5 +1,5 @@
 /**
- * Gestion de la barre de recherche et des fonctionnalités communes
+ * Gestion de la barre de recherche, du menu mobile et des fonctionnalités communes
  */
 document.addEventListener('DOMContentLoaded', function() {
     // 1. Récupération des recettes depuis recipe.js
@@ -23,6 +23,7 @@ document.addEventListener('DOMContentLoaded', function() {
         const recipesContainer = document.getElementById('recipes');
         const placeholder = document.getElementById('search-placeholder');
         const searchInput = document.getElementById('searchInput');
+
         if (!recipesContainer || !placeholder || !searchInput) {
             console.error("Un ou plusieurs éléments manquent : recipesContainer, placeholder ou searchInput.");
         } else {
@@ -51,6 +52,7 @@ document.addEventListener('DOMContentLoaded', function() {
                     recipesContainer.appendChild(recipeCard);
                 });
             }
+
             // Fonction de recherche
             function performSearch(query) {
                 if (!query || query.length < 2) {
@@ -64,12 +66,15 @@ document.addEventListener('DOMContentLoaded', function() {
                 );
                 displaySearchResults(filteredRecipes);
             }
+
             // Écouteurs d'événements
             searchInput.addEventListener('input', function() {
                 const query = this.value.trim().toLowerCase();
                 performSearch(query);
             });
-            searchInput.addEventListener('keyup', function(e) {
+            
+            // L'événement keyup peut être simplifié en un simple "Enter"
+            searchInput.addEventListener('keydown', function(e) {
                 if (e.key === 'Enter') {
                     const query = this.value.trim().toLowerCase();
                     performSearch(query);
@@ -77,7 +82,31 @@ document.addEventListener('DOMContentLoaded', function() {
             });
         }
     }
-    // 3. Bouton "Retour en haut"
+
+    // 3. Gestion du menu mobile (ajout de cette section) 🍔
+    const navToggle = document.querySelector('.nav-toggle');
+    const navLinks = document.getElementById('main-menu');
+
+    if (navToggle && navLinks) {
+        navToggle.addEventListener('click', () => {
+            // Bascule la classe 'active' pour afficher/masquer le menu
+            navLinks.classList.toggle('active');
+
+            // Met à jour l'attribut aria-expanded pour l'accessibilité
+            const isExpanded = navToggle.getAttribute('aria-expanded') === 'true';
+            navToggle.setAttribute('aria-expanded', !isExpanded);
+        });
+
+        // Ferme le menu si l'utilisateur clique sur un lien (expérience mobile)
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                navToggle.setAttribute('aria-expanded', 'false');
+            });
+        });
+    }
+
+    // 4. Bouton "Retour en haut"
     const scrollTopBtn = document.getElementById('scrollTopBtn');
     if (scrollTopBtn) {
         window.addEventListener('scroll', () => {
@@ -87,13 +116,15 @@ document.addEventListener('DOMContentLoaded', function() {
             window.scrollTo({ top: 0, behavior: 'smooth' });
         });
     }
-    // 4. Gestion de la navigation active
+
+    // 5. Gestion de la navigation active (mise à jour des sélecteurs)
     const currentPath = window.location.pathname.split('/').pop();
-    document.querySelectorAll('.side-nav-link').forEach(link => {
-        const linkPath = link.getAttribute('href');
+    // On utilise le sélecteur '.nav-link' de notre nouvelle structure
+    document.querySelectorAll('.nav-link').forEach(link => {
+        const linkPath = link.getAttribute('href').split('/').pop();
         if ((currentPath === '' || currentPath === 'index.html') && linkPath === '#') {
             link.classList.add('active');
-        } else if (currentPath === linkPath.split('/').pop()) {
+        } else if (currentPath === linkPath) {
             link.classList.add('active');
         }
     });

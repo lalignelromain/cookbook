@@ -6,110 +6,47 @@
     <title>Entrées | Recettes de Prestige</title>
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/recipe.css">
 </head>
 <body>
-    <!-- Barre latérale -->
-    <nav class="side-nav">
-        <div class="side-nav-header">
+    
+    <nav class="mobile-nav">
+        <div class="mobile-nav-header">
             <span class="nav-logo" role="img" aria-label="Toque de cuisine">🧑‍🍳</span>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Menu principal">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
         </div>
-        <ul class="side-nav-links">
-            <li>
-                <a href="../index.html" class="side-nav-link">
-                    <span class="link-icon">🏠</span>
-                    <span class="link-label">Accueil</span>
-                </a>
-            </li>
-            <li>
-                <a href="#" class="side-nav-link active">
-                    <span class="link-icon">🍽️</span>
-                    <span class="link-label">Entrées</span>
-                </a>
-            </li>
-            <li>
-                <a href="plats.html" class="side-nav-link">
-                    <span class="link-icon">🍲</span>
-                    <span class="link-label">Plats</span>
-                </a>
-            </li>
-            <li>
-                <a href="desserts.html" class="side-nav-link">
-                    <span class="link-icon">🍰</span>
-                    <span class="link-label">Desserts</span>
-                </a>
-            </li>
-            <li>
-                <a href="boissons.html" class="side-nav-link">
-                    <span class="link-icon">🍷</span>
-                    <span class="link-label">Boissons</span>
-                </a>
-            </li>
-            <li>
-                <a href="sauces-epices.html" class="side-nav-link">
-                    <span class="link-icon">🧂</span>
-                    <span class="link-label">Sauces & Épices</span>
-                </a>
-            </li>
-            <li>
-                <a href="apero-dinatoire.html" class="side-nav-link">
-                    <span class="link-icon">🥪</span>
-                    <span class="link-label">Apéro Dinatoire</span>
-                </a>
-            </li>
+        <ul class="nav-links" id="main-menu">
+            <li><a href="../index.html" class="nav-link">🏠 Accueil</a></li>
+            <li><a href="entrees.html" class="nav-link active" aria-current="page">🍽️ Entrées</a></li>
+            <li><a href="plats.html" class="nav-link">🍲 Plats</a></li>
+            <li><a href="desserts.html" class="nav-link">🍰 Desserts</a></li>
+            <li><a href="boissons.html" class="nav-link">🍷 Boissons</a></li>
+            <li><a href="sauces-epices.html" class="nav-link">🧂 Sauces & Épices</a></li>
+            <li><a href="apero-dinatoire.html" class="nav-link">🥪 Apéro Dinatoire</a></li>
         </ul>
     </nav>
-    <!-- Contenu principal -->
-    <main>
-        <section class="hero-section fade-in">
+
+    <main class="main-content">
+        <header class="hero-section fade-in">
             <h1 class="hero-title">Entrées</h1>
             <p class="hero-subtitle">Des idées légères et savoureuses pour commencer le repas.</p>
-        </section>
-        <!-- Grille des recettes -->
+        </header>
+
         <section class="recipes-grid" id="recipes">
-            <article class="recipe-card fade-in" data-tags="automne végétarien potimarron">
-                <div class="recipe-card-image" aria-label="Velouté de Potimarron">🍲</div>
-                <div class="recipe-card-content">
-                    <h3>Velouté de Potimarron</h3>
-                    <p>Un classique automnal revisité avec une touche de noisette torréfiée.</p>
-                    <a href="../recipes/veloute-potimarron.html" class="btn">Voir la recette</a>
-                </div>
-            </article>
-            <article class="recipe-card fade-in" data-tags="apéritif tartare">
-                <div class="recipe-card-image" aria-label="Tartare de Saumon">🐟</div>
-                <div class="recipe-card-content">
-                    <h3>Tartare de Saumon</h3>
-                    <p>Fraîcheur et élégance pour un apéritif raffiné.</p>
-                    <a href="../recipes/tartare-saumon.html" class="btn">Voir la recette</a>
-                </div>
-            </article>
-            <article class="recipe-card fade-in" data-tags="été frais">
-                <div class="recipe-card-image" aria-label="Bruschetta Tomate-Mozzarella">🍅</div>
-                <div class="recipe-card-content">
-                    <h3>Bruschetta Tomate-Mozzarella</h3>
-                    <p>Un incontournable italien, simple et gourmand.</p>
-                    <a href="../recipes/bruschetta-tomate.html" class="btn">Voir la recette</a>
-                </div>
-            </article>
-            <article class="recipe-card fade-in" data-tags="été frais poulet classique">
-                <div class="recipe-card-image" aria-label="Salade César">🥗</div>
-                <div class="recipe-card-content">
-                    <h3>Salade César</h3>
-                    <p>La recette traditionnelle avec laitue croquante, poulet grillé et sauce onctueuse.</p>
-                    <a href="../recipes/salade-cesar.html" class="btn">Voir la recette</a>
-                </div>
-            </article>
-            <article class="recipe-card fade-in" data-tags="été frais poisson légumes">
-                <div class="recipe-card-image" aria-label="Ravioles de courgettes à la truite fumée">🥟</div>
-                <div class="recipe-card-content">
-                    <h3>Ravioles de courgettes à la truite fumée</h3>
-                    <p>Des ravioles légères et gourmandes, parfaites pour un repas estival.</p>
-                    <a href="../recipes/raviole-courgette-truite.html" class="btn">Voir la recette</a>
-                </div>
-            </article>
         </section>
     </main>
-    <!-- Bouton de retour en haut -->
-    <button class="scroll-top-btn" id="scrollTopBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">↑</button>
-    <script src="../assets/js/main.js"></script>
+    
+    <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Retour en haut de page">↑</button>
+    
+    <footer>
+        <p>© 2025 Recettes</p>
+    </footer>
+    
+    <script src="../assets/js/recipe.js" defer></script>
+    <script src="../assets/js/main.js" defer></script>
 </body>
 </html>

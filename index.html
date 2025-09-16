@@ -7,86 +7,58 @@
     <meta name="description" content="Découvrez des recettes raffinées et accessibles, classées par catégories : entrées, plats, desserts et boissons.">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/recipe.css">
 </head>
 <body>
-    <!-- Barre latérale -->
-    <nav class="side-nav">
-        <div class="side-nav-header">
-            <span class="nav-logo" role="img" aria-label="Toque de cuisine" style="font-size: 36px; display: block; text-align: center; line-height: 50px;">🧑‍🍳</span>
+
+    <nav class="mobile-nav">
+        <div class="mobile-nav-header">
+            <span class="nav-logo" role="img" aria-label="Toque de cuisine">🧑‍🍳</span>
+            <button class="nav-toggle" aria-expanded="false" aria-controls="main-menu" aria-label="Menu principal">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
         </div>
-        <ul class="side-nav-links">
-            <li>
-                <a href="#" class="side-nav-link active" aria-current="page">
-                    <span class="link-icon">🏠</span>
-                    <span class="link-label">Accueil</span>
-                </a>
-            </li>
-            <li>
-                <a href="pages/entrees.html" class="side-nav-link">
-                    <span class="link-icon">🍽️</span>
-                    <span class="link-label">Entrées</span>
-                </a>
-            </li>
-            <li>
-                <a href="pages/plats.html" class="side-nav-link">
-                    <span class="link-icon">🍲</span>
-                    <span class="link-label">Plats</span>
-                </a>
-            </li>
-            <li>
-                <a href="pages/desserts.html" class="side-nav-link">
-                    <span class="link-icon">🍰</span>
-                    <span class="link-label">Desserts</span>
-                </a>
-            </li>
-            <li>
-                <a href="pages/boissons.html" class="side-nav-link">
-                    <span class="link-icon">🍷</span>
-                    <span class="link-label">Boissons</span>
-                </a>
-            </li>
-            <li>
-                <a href="pages/sauces-epices.html" class="side-nav-link">
-                    <span class="link-icon">🧂</span>
-                    <span class="link-label">Sauces & Épices</span>
-                </a>
-            </li>
-            <li>
-                <a href="pages/apero-dinatoire.html" class="side-nav-link">
-                    <span class="link-icon">🥪</span>
-                    <span class="link-label">Apéro Dinatoire</span>
-                </a>
-            </li>
+        <ul class="nav-links" id="main-menu">
+            <li><a href="#" class="nav-link active" aria-current="page">🏠 Accueil</a></li>
+            <li><a href="pages/entrees.html" class="nav-link">🍽️ Entrées</a></li>
+            <li><a href="pages/plats.html" class="nav-link">🍲 Plats</a></li>
+            <li><a href="pages/desserts.html" class="nav-link">🍰 Desserts</a></li>
+            <li><a href="pages/boissons.html" class="nav-link">🍷 Boissons</a></li>
+            <li><a href="pages/sauces-epices.html" class="nav-link">🧂 Sauces & Épices</a></li>
+            <li><a href="pages/apero-dinatoire.html" class="nav-link">🥪 Apéro Dinatoire</a></li>
         </ul>
     </nav>
-    <!-- Contenu principal -->
-    <main>
-        <section class="hero-section fade-in">
+
+    <main class="main-content">
+        <header class="hero-section fade-in">
             <h1 class="hero-title">Livre de Recettes</h1>
             <p class="hero-subtitle">Mes recettes condensées dans un site</p>
-        </section>
-        <!-- Barre de recherche -->
+        </header>
+
         <section class="search-filters">
             <div class="search-bar">
                 <input type="text" placeholder="Rechercher une recette..." id="searchInput">
                 <button id="searchBtn">🔍</button>
             </div>
         </section>
-        <!-- Grille des recettes (vide au chargement, remplie par JS) -->
+
         <section class="recipes-grid" id="recipes">
-            <p id="search-placeholder" style="text-align: center; grid-column: 1 / -1; color: var(--primary); font-style: italic;">
+            <p id="search-placeholder" class="placeholder-text">
                 Recherchez une recette par titre ou ingrédient...
             </p>
-            <!-- Les résultats seront ajoutés ici dynamiquement -->
         </section>
+
     </main>
-    <!-- Bouton de retour en haut -->
+    
     <button class="scroll-top-btn" id="scrollTopBtn" aria-label="Retour en haut de page">↑</button>
-    <!-- Pied de page -->
+    
     <footer>
         <p>© 2025 Recettes</p>
     </footer>
-    <script src="assets/js/recipe.js"></script>
+
+    <script src="assets/js/recipe.js" defer></script>
     <script src="assets/js/main.js" defer></script>
 </body>
 </html>
